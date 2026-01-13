@@ -1,0 +1,7 @@
+Invoice #INV-2024-001
+Client: Acme Corp
+Total Amount: $15,000.00
+Payment Terms: Net 30
+Bank Account: 987654321
+Routing Number: 012345678
+SWIFT/BIC: ACMEUS33

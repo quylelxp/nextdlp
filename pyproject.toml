@@ -1,0 +1,18 @@
+[project]
+name = "dlp"
+version = "0.1.0"
+description = "DLP workflow"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=6.2.0",
+    "temporalio>=1.21.1",
+    "httpx>=0.27.0",
+    "sentence-transformers>=3.0.1",
+    "numpy>=1.26.0",
+    "mlx-whisper>=0.4.3",
+    "markitdown[docx,pdf,pptx,xls,xlsx]>=0.1.4",
+    "ollama>=0.6.1",
+    "gradio-pdf>=0.0.3",
+    "typer>=0.21.0",
+]

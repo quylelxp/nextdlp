@@ -1,0 +1,7 @@
+Subject: Employee Onboarding Info
+
+Name: John Doe
+Date of Birth: 1985-05-20
+SSN: 123-45-6789
+Home Address: 123 Maple St, Springfield, IL
+Phone: 555-0199
